@@ -92,10 +92,10 @@ const ahmed = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=a7medtwfeek&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ahmed Twfeek GitHub stats" height="170" />
+<img src="https://github-stats-extended.vercel.app/api?username=a7medtwfeek&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ahmed Twfeek GitHub stats" height="170" />
 <img src="https://streak-stats.demolab.com?user=a7medtwfeek&theme=tokyonight&hide_border=true" alt="Ahmed Twfeek GitHub streak" height="170" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a7medtwfeek&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=a7medtwfeek&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
